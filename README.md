@@ -8,6 +8,7 @@ A web-based version of to-do app.
 - [Installation](#installation)
 - [Screenshots](#screenshots)
 - [Roadmap](#roadmap)
+- [License](#license)
 
 ## Features
 
@@ -36,6 +37,11 @@ cd to-do-app
 - [x] Feature 1
 - [ ] Feature 2 (upcoming)
 - [ ] Feature 3 (planned)
+
+## License
+
+This project is free to use for personal and educational purposes only.
+Any use, sharing, or modification of this project must include proper attribution to the original author.
 
 ---
 
