@@ -7,7 +7,7 @@ A web-based version of to-do app.
 - [Features](#features)
 - [Installation](#installation)
 - [Screenshots](#screenshots)
-- - [Roadmap](#roadmap)
+- [Roadmap](#roadmap)
 
 ## Features
 
