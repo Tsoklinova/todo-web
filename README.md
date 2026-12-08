@@ -29,7 +29,7 @@ cd to-do-app
 
 ## Screenshots
 
-![Screenshot](https://via.placeholder.com/800x400?text=Screenshot)
+![Screenshot](https://github.com/Tsoklinova/todo-web/blob/main/assets/v1.0.png)
 
 ## Roadmap
 
